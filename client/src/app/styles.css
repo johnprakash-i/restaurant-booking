@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply min-h-screen bg-ink text-fog antialiased;
+  font-family: "Manrope", "Space Grotesk", "Segoe UI", sans-serif;
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(109, 228, 198, 0.22), transparent 35%),
+    radial-gradient(circle at 78% 8%, rgba(255, 176, 137, 0.14), transparent 30%),
+    linear-gradient(170deg, #051416 0%, #081e21 45%, #041212 100%);
+  background-attachment: fixed;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+.glass {
+  @apply border border-white/10 bg-white/5 backdrop-blur-md shadow-glow;
+}
+
+.container-app {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
+
+.heading-xl {
+  @apply text-4xl font-semibold tracking-tight text-white md:text-6xl;
+}
+
+.heading-md {
+  @apply text-2xl font-semibold tracking-tight text-white md:text-3xl;
+}
+
+.text-muted {
+  @apply text-fog/70;
+}
+
